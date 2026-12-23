@@ -1,0 +1,8 @@
+check_name,orphans
+items_without_order,0
+items_without_product,0
+items_without_seller,0
+payments_without_order,0
+reviews_without_order,0
+orders_without_items,775
+orders_without_payment,1

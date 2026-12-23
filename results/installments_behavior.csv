@@ -1,0 +1,7 @@
+installment_band,band_floor,payments,pct_of_card_payments,avg_payment_brl,total_paid_brl
+0 (anomaly),0,2,0.0,94.31,188.63
+1x (no installments),1,25455,33.15,95.87,2440445.43
+2-3x,2,22874,29.79,134.23,3070386.83
+4-6x,4,16257,21.17,181.32,2947693.72
+7-10x,7,11866,15.45,333.83,3961173.99
+11x+,11,341,0.44,358.34,122195.59

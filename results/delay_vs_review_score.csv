@@ -1,0 +1,7 @@
+delay_band,band_floor,reviewed_orders,avg_delivery_days,avg_review_score,pct_low_score_1_2
+7+ days early,-147,75744,10.26,4.313,9.0
+1-6 days early,-6,12419,14.18,4.179,10.58
+On estimate day,0,1280,19.14,4.034,12.42
+1-3 days late,1,1852,23.29,3.291,32.13
+4-7 days late,4,1748,28.16,2.105,67.62
+8+ days late,8,2781,44.31,1.696,79.29

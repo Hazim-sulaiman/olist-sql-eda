@@ -1,0 +1,6 @@
+ticket_band,band_floor,card_payments,avg_installments,pct_using_installments
+Under R$50,0.01,13343,1.68,36.61
+R$50-100,50.0,22552,2.73,57.22
+R$100-200,100.0,24653,3.82,77.97
+R$200-500,200.0,12755,5.18,87.1
+R$500+,500.0,3492,7.18,92.1

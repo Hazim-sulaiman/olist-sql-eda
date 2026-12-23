@@ -1,0 +1,6 @@
+reconciliation,orders,pct_of_orders,avg_difference_brl,total_difference_brl
+Reconciled (<= R$0.01),98362,98.91,-0.0,-0.67
+Payment without items,775,0.78,,
+Paid more than items+freight,264,0.27,11.63,3070.14
+Paid less than items+freight,39,0.04,-5.1,-199.08
+Items without payment,1,0.0,,

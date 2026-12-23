@@ -1,0 +1,6 @@
+key_checked,rows,distinct_keys
+orders.order_id,99441,99441
+customers.customer_id,99441,99441
+customers.customer_unique_id,99441,96096
+order_reviews.review_id,99224,98410
+order_reviews.order_id,99224,98673

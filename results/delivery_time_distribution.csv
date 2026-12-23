@@ -1,0 +1,2 @@
+delivered_orders,avg_delivery_days,median_delivery_days,p90_delivery_days,max_delivery_days,late_pct,avg_days_late_when_late,avg_days_early_when_early
+96470,12.5,10.0,23.0,210,6.77,10.62,13.51

@@ -1,0 +1,6 @@
+freight_band,band_floor,reviewed_orders,avg_review_score
+Freight <10% of price,0.0,15149,4.206
+Freight 10-25%,0.1,37903,4.17
+Freight 25-50%,0.25,27598,4.137
+Freight 50-100%,0.5,12127,4.124
+Freight exceeds price,1.0005,3055,4.034
